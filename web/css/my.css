@@ -1,0 +1,40 @@
+@font-face {
+    font-family: 'Courier New', Courier, monospace;
+    src: url(./my.css);
+}
+
+h1 {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 600;
+    font-size: medium;
+
+}
+
+h2, h3 {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+    font-size: medium;
+
+}
+
+p {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 400;
+    font-size: medium;
+
+}
+
+#header .navbar {
+    background-color: rgb(64, 105, 91) !important; /* Твой цвет (например, оранжевый) */
+}
+
+
+body {
+    background-color: rgb(209, 255, 240) !important;
+}
+
+#footer {
+    background-color: rgb(64, 105, 91) !important;
+
+
+}
